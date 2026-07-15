@@ -1,0 +1,20 @@
+{
+  "name": "polymarket-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Smart money copy trading agent for Polymarket",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "dev": "npx tsx --watch src/index.ts",
+    "dry-run": "npx tsx src/index.ts",
+    "test:live": "npx tsx src/test-live-trade.ts"
+  },
+  "dependencies": {
+    "@catalyst-team/poly-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.7.2"
+  }
+}

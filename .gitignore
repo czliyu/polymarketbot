@@ -1,0 +1,18 @@
+# Environment — contains private keys, NEVER commit
+.env
+
+# Runtime data — wallet snapshots, positions, trade history
+data/
+
+# Alert logs — daily markdown files
+alerts/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+{
+  "schedule": {
+    "discoveryIntervalMinutes": 60,
+    "tradePollIntervalSeconds": 30,
+    "dailySummaryHourUTC": 22
+  },
+  "discovery": {
+    "leaderboardLookback": "1w",
+    "minLeaderboardPnL": 1000,
+    "minLeaderboardWinRate": 0.5,
+    "minTradeCount": 5,
+    "maxWalletsToTrack": 50
+  },
+  "filters": {
+    "minMarketVolumeUSDC": 5000,
+    "maxSpreadPercent": 3,
+    "minLiquidityUSDC": 2000,
+    "maxEntryDelaySeconds": 120,
+    "minMarketCapUSDC": 10000,
+    "blockedMarketSlugs": [],
+    "allowedMarketCategories": ["all"]
+  },
+  "risk": {
+    "dryRun": true,
+    "maxPositionSizeUSDC": 100,
+    "maxDailyLossUSDC": 500,
+    "maxOpenPositions": 5,
+    "maxPositionPerMarketPercent": 10,
+    "emergencyStop": false
+  },
+  "alerts": {
+    "dedupWindowHours": 24,
+    "minScoreForUrgent": 8,
+    "consoleOutput": true,
+    "markdownLog": true
+  },
+  "manualWallets": []
+}
